@@ -1,0 +1,76 @@
+{
+  "payer_hypothesis": "breakout monetises predicted expansion: when the model forecasts a large range, momentum + stop-cascade flow pays the breakout direction",
+  "n_trades": 844,
+  "mean_net_ticks": -5.39,
+  "median_net_ticks": -9.5,
+  "usd_per_trade": -26.95,
+  "pct_positive": 0.467,
+  "t_stat": -0.76,
+  "p_one_sided": 0.7758,
+  "G_cost": {
+    "mean_net": -5.39,
+    "cost_floor": 3.0,
+    "t": -0.76,
+    "pass": false
+  },
+  "G_random": {
+    "real": -5.39,
+    "null_mean": -3.02,
+    "p": 0.662,
+    "pass": false
+  },
+  "G_time_matched": {
+    "null_mean": -3.89,
+    "p": 0.5953,
+    "pass": false
+  },
+  "G_vol_matched": {
+    "null_mean": -2.54,
+    "real": -5.39,
+    "p": 0.6613,
+    "pass": false,
+    "note": "does candidate beat same-vol-state, same-side random entries?"
+  },
+  "G_concentration": {
+    "n_days": 123,
+    "top5_day_share": -1.226,
+    "mean_drop_top5": -12.63,
+    "dayblock_boot_CI95": [
+      -17.45,
+      7.45
+    ],
+    "pass": false
+  },
+  "G_stability": {
+    "periods_positive": 3,
+    "n_periods": 6,
+    "worst_period": -32.85,
+    "pass": false
+  },
+  "G_dsr": {
+    "sharpe": -0.026,
+    "sr0": 0.013,
+    "dsr": 0.126,
+    "n_trials_declared": 8,
+    "pass": false
+  },
+  "sizing": {
+    "per_trade_sharpe": -0.026,
+    "sharpe_se": 0.034,
+    "sharpe_95lb": -0.094,
+    "frac_kelly_on_lower_bound": 0.0,
+    "note": "size on the 95% lower-bound Sharpe, not the point estimate (Wiecki R^2<0.025)"
+  },
+  "gates_passed": "0/7",
+  "verdict": "REJECT (0/7)",
+  "hard_gates": [
+    "G_cost",
+    "G_random",
+    "G_time_matched",
+    "G_vol_matched",
+    "G_concentration",
+    "G_stability",
+    "G_dsr"
+  ],
+  "total_usd": -22748.23
+}

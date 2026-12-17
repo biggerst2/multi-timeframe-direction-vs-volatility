@@ -1,0 +1,22 @@
+{
+  "n_sampled": 200,
+  "months_sampled": [
+    "2025-11",
+    "2026-03"
+  ],
+  "deviations": {
+    "rngpos": 0,
+    "mom5": 0,
+    "fwd_var_real_5": 0,
+    "fwd_var_real_30": 0,
+    "join": 0
+  },
+  "worst_relative": {
+    "rngpos": 0.0,
+    "mom5": 0.0,
+    "fwd_var_real_5": 0.0,
+    "fwd_var_real_30": 0.0,
+    "join": 0.0
+  },
+  "pass": true
+}

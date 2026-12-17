@@ -1,0 +1,25 @@
+{
+  "instrument": "NQ",
+  "n_bars": 177693,
+  "n_features": 42,
+  "horizon_min": 30,
+  "direction": {
+    "oos_ic": 0.0051,
+    "oos_ic_shuffled": 0.0026
+  },
+  "vol_reaction": {
+    "oos_ic": 0.4008,
+    "oos_ic_shuffled": -0.0394
+  },
+  "reaction_range": {
+    "oos_ic": 0.7325,
+    "oos_ic_shuffled": -0.0848
+  },
+  "anchors": {
+    "15m_trend_vs_fwd_direction": 0.0117,
+    "30m_trend_vs_fwd_direction": 0.0055,
+    "15m_vol_vs_fwd_absret": 0.3561,
+    "ltf_natr_vs_fwd_absret": 0.4577
+  },
+  "verdict": "VOL/REACTION predictable, DIRECTION not"
+}
